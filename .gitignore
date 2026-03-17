@@ -1,0 +1,10 @@
+# Ignore Jupyter Notebooks
+*.ipynb
+
+# Temp Render Folders
+.v_*
+__pycache__/
+
+# OS files
+Thumbs.db
+Desktop.ini

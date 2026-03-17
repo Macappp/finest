@@ -1,0 +1,11 @@
+playwright
+beautifulsoup4
+aiohttp
+pillow
+tqdm
+
+
+#pip install -r requirements.txt
+#playwright install chromium
+
+## run karne ke liye: & "C:\Users\reing\AppData\Local\Python\bin\python.exe" email_media_renderer.py
